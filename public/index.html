@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Conector ARCA</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Figtree:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="boot" class="boot"><span><span class="spin"></span> Cargando Conector ARCA…</span></div>
+<div id="auth" hidden></div>
+
+<div class="app" id="app" hidden>
+  <aside class="side" id="side" aria-label="Menú principal">
+    <div class="side-inner">
+      <div class="brand">
+        <img class="logo" src="icon.svg" alt="">
+        <div><b>Conector ARCA</b><small>Herramienta no oficial</small></div>
+      </div>
+      <nav class="nav" id="nav" aria-label="Secciones"></nav>
+      <div class="side-foot" id="sideFoot" aria-label="Emisor configurado"></div>
+    </div>
+  </aside>
+  <div class="backdrop" id="backdrop" hidden></div>
+
+  <div class="content">
+    <header class="top">
+      <div class="prodbar" id="prodbar" hidden>Ambiente de producción: los comprobantes que emitas tienen validez fiscal.</div>
+      <div class="top-row">
+        <button class="iconbtn" id="menuBtn" type="button" aria-label="Mostrar u ocultar el menú" aria-controls="side" aria-expanded="true"></button>
+        <div class="title"><h1 id="pageTitle">Inicio</h1><p class="sub" id="pageSub"></p></div>
+        <span class="envpill homo" id="envPill"><i></i><span>Homologación</span></span>
+        <button class="iconbtn" id="themeBtn" type="button" aria-label="Cambiar entre tema claro y oscuro"></button>
+        <button class="userbtn" id="userBtn" type="button" aria-haspopup="menu" aria-expanded="false"><span class="av" id="userAv">?</span><span id="userName"></span></button>
+      </div>
+      <div class="top-sub">
+        <div class="chips" id="chips"></div>
+        <span class="spacer"></span>
+        <label class="switch"><input type="checkbox" id="techToggle"> Mostrar detalle técnico</label>
+      </div>
+      <div class="menu" id="userMenu" role="menu" hidden></div>
+    </header>
+    <main class="main" id="main" tabindex="-1"></main>
+  </div>
+</div>
+
+<script src="vendor/qrcode.js"></script>
+<script src="core.js"></script>
+<script src="login.js"></script>
+<script src="views1.js"></script>
+<script src="views2.js"></script>
+<script src="views3.js"></script>
+<script src="views4.js"></script>
+<script src="views5.js"></script>
+<script src="manual.js"></script>
+<script src="boot.js"></script>
+</body>
+</html>
