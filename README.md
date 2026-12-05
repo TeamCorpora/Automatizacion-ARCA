@@ -2,7 +2,6 @@
 
 > **Creado por Gianfranco Cossutta · Grupo Folcrum. Prohibida su comercialización.**
 >
-> Herramienta **no oficial**: no está desarrollada ni respaldada por ARCA.
 
 Aplicación local para Windows y Mac que se conecta con los servicios de **ARCA** (ex AFIP) para emitir comprobantes electrónicos, traer los comprobantes **recibidos y emitidos** de un período y consultar datos del padrón, sin cargar nada a mano en el portal. Se usa también como herramienta de capacitación.
 
